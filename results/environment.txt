@@ -1,0 +1,8 @@
+OS: Windows-10-10.0.26200-SP0
+Python: 3.8.20
+numpy: 1.21.6
+pandas: 1.4.1
+scikit-learn: 0.22.1
+matplotlib: 3.7.5
+scipy: 1.10.1
+joblib: 1.4.2

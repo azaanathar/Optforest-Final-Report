@@ -1,0 +1,50 @@
+Dataset: synth_gauss
+
+L2OPT:
+	AUC score:	 1.0
+	AUC std:	 0.0
+	PR score:	 1.0
+	PR std:	 0.0
+	Training time:	 8.482450517018636
+	Testing time:	 65.25436894098918
+
+Dataset: synth_gauss
+
+L2OPT:
+	AUC score:	 1.0
+	AUC std:	 0.0
+	PR score:	 1.0
+	PR std:	 0.0
+	Training time:	 8.492612409591676
+	Testing time:	 65.61374405225118
+
+Dataset: synth_gauss
+
+L2OPT:
+	AUC score:	 1.0
+	AUC std:	 0.0
+	PR score:	 1.0
+	PR std:	 0.0
+	Training time:	 8.516984907786052
+	Testing time:	 64.51967040697734
+
+Dataset: synth_gauss
+
+L2OPT:
+	AUC score:	 1.0
+	AUC std:	 0.0
+	PR score:	 1.0
+	PR std:	 0.0
+	Training time:	 8.45497759183248
+	Testing time:	 64.38143657048543
+
+Dataset: synth_gauss
+
+L2OPT:
+	AUC score:	 1.0
+	AUC std:	 0.0
+	PR score:	 1.0
+	PR std:	 0.0
+	Training time:	 8.385253556569417
+	Testing time:	 63.840688625971474
+
